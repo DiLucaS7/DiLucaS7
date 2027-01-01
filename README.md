@@ -1,3 +1,5 @@
+![Julles Di Lucas](banner-terminal-java.gif)
+
 # Julles Di Lucas
 
 Estudante de Engenharia de Computação (9º semestre, Faculdade Meta) · Santana/AP
